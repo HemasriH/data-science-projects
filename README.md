@@ -23,8 +23,7 @@ https://github.com/HemasriH/cyberbullying-risk-prediction
 * Predicts churn risk and suggests marketing strategies
 
 🔗 Project Link:
-https://github.com/HemasriH/ecommerce-marketing-analytics
-
+https://github.com/HemasriH/customer-dropoff-prediction
 ---
 
 ###  3. Chennai Crime Risk Analysis (Big Data)
