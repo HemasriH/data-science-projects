@@ -48,6 +48,4 @@ https://github.com/HemasriH/chennai-crime-risk-analysis
 
 ---
 
-##  About Me
 
-I am an MSc Data Science student passionate about solving real-world problems using data and machine learning
